@@ -1,8 +1,10 @@
 Joshua Burton Responsibilities:
+
 Serialization/template creation - to store a video information
 
 
-David Xiao Responsibilities
+David Xiao Responsibilities:
+
 Background Music
 Matching Game
 
