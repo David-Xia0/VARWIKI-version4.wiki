@@ -30,8 +30,9 @@
 
 ## 14/10/19
 * Split responsibilities and divided workload: 
-       1. Joshua Burton: Serialization/template creation - to store video information
-       2. David Xiao: Background Music Matching Game
+      
+1. Joshua Burton: Serialization/template creation - to store video information  
+2. David Xiao: Background Music Matching Game
 
 * Target User is either 2nd language speaker or child 7-10
 
